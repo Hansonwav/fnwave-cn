@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1034" viewBox="90 -10 353 405.56" fill="none" stroke="white" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round">
+  <g>
+<g class="silhouette">
+            <path pathLength="1" d="M117 116 Q125 81 154 55 L139 59 C168 25 218 11 254 22 Q274 8 302 12 L289 22 C358 30 405 89 401 161 C400 189 391 216 405 236 L390 228 Q392 267 418 286"/>
+            <path pathLength="1" d="M418 286 Q392 287 370 267 L378 293 Q353 287 335 266"/>
+            <path pathLength="1" d="M117 116 H176 L186 97 L187 116 H243 L251 103 L253 116 H290 Q295 141 308 157 L315 135 Q327 151 342 157"/>
+            <path pathLength="1" d="M157 116 Q150 137 150 159 M152 225 C154 249 157 273 174 285 C182 291 191 293 203 293 H235 Q254 293 270 282 L302 260"/>
+            <path pathLength="1" d="M238 293 L244 332 M338 240 Q331 283 343 312"/>
+            <path pathLength="1" d="M153 376 L233 331 C218 360 265 367 343 312 L397 345"/>
+          </g>
+          <g class="flow" stroke-width="3.5">
+            <path pathLength="1" d="M208 52 Q176 61 155 94"/>
+            <path pathLength="1" d="M293 62 Q317 121 367 148"/>
+            <path pathLength="1" d="M347 80 Q393 114 382 177"/>
+            <path pathLength="1" d="M369 223 Q373 246 390 261"/>
+            <path pathLength="1" d="M351 245 L357 265"/>
+            <g stroke-width="2.1">
+              <path pathLength="1" d="M331 90 Q344 114 365 128"/>
+            </g>
+          </g>
+          <g class="hatching" stroke-width="2.25">
+            <path pathLength="1" d="M314 257 H325 M306 264 H324 M297 271 H323 M287 278 H323 M277 285 H320 M266 292 H313 M255 299 H303 M251 306 H292 M252 313 H279 M253 320 H262"/>
+          </g>
+          <g class="expression" stroke-width="5.1">
+            <path pathLength="1" d="M152 137 Q159 136 173 143 M207 144 Q245 130 257 137"/>
+            <path pathLength="1" d="M184 249 Q197 251 211 248"/>
+            <path pathLength="1" d="M326 182 C342 158 368 167 368 193 C368 222 341 249 319 238"/>
+            <path pathLength="1" d="M331 207 Q338 185 352 190" stroke-width="4.2"/>
+          </g>
+          <g class="glasses" stroke-width="6">
+            <path pathLength="1" d="M124 161 Q146 157 166 161 C175 163 177 167 177 178 Q176 200 170 216 Q167 223 159 224 Q144 226 130 223 Q122 221 120 212 Q115 193 115 175 Q115 163 124 161 Z"/>
+            <path pathLength="1" d="M177 177 Q185 171 194 177"/>
+            <path pathLength="1" d="M209 161 Q235 157 262 161 C273 163 276 167 276 179 Q275 198 269 215 Q266 223 254 225 Q234 227 214 224 Q205 223 201 213 Q195 197 194 178 Q194 163 209 161 Z"/>
+            <path pathLength="1" d="M276 175 L334 174.5"/>
+          </g>
+        </g>
+</svg>
