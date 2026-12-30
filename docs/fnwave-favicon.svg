@@ -1,1 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img"><title>FnWave 函数波</title><rect width="32" height="32" rx="7" fill="#20201F"/><g transform="translate(3 9) scale(.0553)"><path fill="#FAF6EE" d="M0 242 C47 234 70 201 94 140 L129 56 C151 6 199 -12 240 20 L249 33 C210 17 178 34 160 72 L127 149 C99 219 63 258 0 251 Z M68 110 L150 110 C185 110 205 140 226 181 C242 213 250 223 261 205 L289 164 C309 135 323 143 342 178 L365 211 C375 224 384 204 398 175 L432 110 L470 110 L419 217 C391 273 364 266 339 226 L316 188 C311 180 307 180 301 190 L275 232 C247 275 216 244 196 205 L171 160 C161 141 150 134 132 134 L58 134 Z"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="FnWave Favicon">
+  <title>FnWave</title>
+  <defs>
+    <clipPath id="fw-fav-clip">
+      <rect width="1024" height="1024" rx="184"/>
+    </clipPath>
+    <linearGradient id="fw-fav-bg" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#1d1630"/>
+      <stop offset="52%" stop-color="#0b0914"/>
+      <stop offset="100%" stop-color="#050508"/>
+    </linearGradient>
+    <radialGradient id="fw-fav-aura" cx="51%" cy="49%" r="56%">
+      <stop offset="0%" stop-color="#c4a6ff" stop-opacity="0.44"/>
+      <stop offset="50%" stop-color="#7c56e8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050508" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fw-fav-fg" x1="8%" y1="12%" x2="92%" y2="88%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="32%" stop-color="#e4ccff"/>
+      <stop offset="68%" stop-color="#b192ff"/>
+      <stop offset="100%" stop-color="#8775ff"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#fw-fav-clip)">
+    <rect width="1024" height="1024" fill="url(#fw-fav-bg)"/>
+    <rect width="1024" height="1024" fill="url(#fw-fav-aura)"/>
+    <g transform="translate(512 524) scale(5.12) translate(-58.5 -35)" fill="url(#fw-fav-fg)" fill-rule="evenodd">
+      <path d="M-24 12 L58 -3 L47 7 L24 14 L16 33 L46 26 L36 34 L12 40 L-12 79 L-3 56 L3 42 L-6 43 L-11 37 L7 34 L16 15 L-5 19 Z"/>
+      <path transform="translate(46 0)" d="M6 10 L16 14 L6 54 L39 14 L46 17 L40 53 L74 8 L96 -12 L71 19 L76 13 L36 72 L29 76 L35 29 L4 70 L-4 64 Z"/>
+    </g>
+    <rect x="10" y="10" width="1004" height="1004" rx="174" fill="none" stroke="rgba(230,215,255,0.34)" stroke-width="18"/>
+  </g>
+</svg>
