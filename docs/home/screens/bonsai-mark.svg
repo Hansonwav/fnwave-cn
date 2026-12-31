@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254" role="img" aria-label="Bonsai">
+  <title>Bonsai</title>
+  <defs>
+    <clipPath id="bonsai-leaf-shape">
+      <path clip-rule="evenodd" fill-rule="evenodd" d="M422 504
+        C369 504 331 461 331 411
+        C331 355 375 312 434 311
+        C463 310 476 303 492 276
+        C516 235 551 212 598 212
+        C647 212 683 235 712 279
+        C726 300 737 307 759 311
+        C808 320 841 361 841 410
+        C841 462 800 504 747 504
+        H674
+        C665 504 655 507 646 510
+        C593 533 557 579 557 632
+        C557 650 562 667 572 682
+        C616 694 669 693 710 675
+        C680 665 659 639 659 606
+        C659 565.68 691.68 533 732 533
+        H873
+        C913.32 533 946 565.68 946 606
+        C946 646.32 913.32 679 873 679
+        H781
+        C736 718 676 736 613 733
+        C644 768 658 803 658 839
+        V851
+        C752 850.5 824 847 885 840
+        C899 838.4 909 847 909 859
+        C909 870 902 878 890 880
+        C863 884.5 853 907 828 955
+        C810 989.56 785 1007 751 1007
+        H501
+        C467 1007 442 989.56 424 955
+        C399 907 389 884.5 362 880
+        C350 878 343 870 343 859
+        C343 847 353 838.4 367 840
+        C428 847 500 850.5 596 851
+        V839
+        C596 805 578 775 552 745
+        C523 712 505 678 505 632
+        C505 580 532 535 579 504Z
+        M422 482H747
+        C789 482 823 450 823 409
+        C823 371 795 342 753 335
+        C724 330 710 321 684 293
+        C658 265 631 246 596 246
+        C558 246 533 265 509 293
+        C482 325 467 333 435 334
+        C388 335 349 367 349 411
+        C349 451 381 482 422 482Z
+        M732 551A55 55 0 0 0 732 661H873A55 55 0 0 0 873 551Z
+        M409 879
+        C479 883 555 885 626 885
+        C697 885 773 883 843 879
+        C831 895 818 922 805 944
+        C792 966 775 977 747 977
+        H505
+        C477 977 460 966 447 944
+        C434 922 421 895 409 879Z"/>
+    </clipPath>
+    <radialGradient id="bonsai-leaf-light">
+      <stop stop-color="#f0ffda"/>
+      <stop offset=".27" stop-color="#ddffb3" stop-opacity=".9"/>
+      <stop offset=".71" stop-color="#c0ed8e" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#a9d97e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bonsai-leaf-front" x1="0%" y1="33%" x2="100%" y2="55%">
+      <stop offset="0" stop-color="#88ca42"/>
+      <stop offset="0.23" stop-color="#b1e782"/>
+      <stop offset="0.48" stop-color="#e1ffbc"/>
+      <stop offset="0.72" stop-color="#a0d966"/>
+      <stop offset="0.86" stop-color="#d5ffa8"/>
+      <stop offset="1" stop-color="#88ca42"/>
+    </linearGradient>
+  </defs>
+  <g id="bonsai-leaf-wave" fill="none">
+    <path stroke="url(#bonsai-leaf-front)" stroke-width="24" d="M341 410C386 380 416 414 463 414C513 414 544 360 599 360C663 360 696 423 758 423C788 423 809 411 832 393"/>
+    <path stroke="url(#bonsai-leaf-front)" stroke-width="15" d="M666 622C694 590 733 591 771 609C801 623 817 637 839 637C877 637 895 610 939 613"/>
+  </g>
+  <g clip-path="url(#bonsai-leaf-shape)">
+    <rect x="315" y="194" width="648" height="848" fill="#88ca42"/>
+    <g fill="url(#bonsai-leaf-light)">
+      <ellipse id="bonsai-leaf-crown" rx="146" ry="82" transform="translate(669 249) rotate(-49)" opacity="0.99"/>
+      <ellipse id="bonsai-leaf-trunk" rx="180" ry="95" transform="translate(585 523) rotate(-52)" opacity="0.43"/>
+      <ellipse id="bonsai-leaf-heart" rx="166" ry="84" transform="translate(557 675) rotate(-46)" opacity="0.95"/>
+      <ellipse id="bonsai-leaf-branch" rx="231" ry="75" transform="translate(813 611) rotate(-50)" opacity="0.93"/>
+      <ellipse id="bonsai-leaf-bowl" rx="219" ry="85" transform="translate(729 894) rotate(-50)" opacity="0.94"/>
+      <ellipse id="bonsai-leaf-base" rx="147" ry="79" transform="translate(663 993) rotate(-33)" opacity="0.36"/>
+      <ellipse id="bonsai-leaf-foot" rx="115" ry="83" transform="translate(551 1021) rotate(-32)" opacity="0.18"/>
+    </g>
+  </g>
+</svg>
